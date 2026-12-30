@@ -12,7 +12,7 @@
 
 I'm Stebin, from Kerala. I build AI systems end to end: collecting the data, training and testing the models, and serving them through APIs in Docker.
 
-I studied Electrical & Electronics (B.Tech) and I'm now in data science training at Brototype, Kochi.
+B.Tech Graduate | Data Science Trainee at Brototype, Kochi.
 
 **Open to:** AI Engineer, ML Engineer and Python Developer roles, in India or remote.
 
